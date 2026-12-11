@@ -931,5 +931,6 @@ pub mod three_thousand_nine_hundred_forty_six;
 pub mod three_thousand_nine_hundred_forty_seven;
 pub mod three_thousand_nine_hundred_sixty_three;
 pub mod three_thousand_nine_hundred_seventy;
+pub mod three_thousand_nine_hundred_eighty_three;
 
 pub mod lcp_forty;
