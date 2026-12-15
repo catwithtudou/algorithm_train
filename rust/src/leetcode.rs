@@ -185,6 +185,7 @@ pub mod one_thousand_nine_hundred_seventy_five;
 pub mod one_thousand_nine_hundred_seventy_nine;
 pub mod one_thousand_nine_hundred_eighty;
 pub mod one_thousand_nine_hundred_eighty_four;
+pub mod one_thousand_nine_hundred_ninety_two;
 pub mod two_thousand_and_three;
 pub mod two_hundred_thirty_and_five;
 pub mod two_hundred_thirty_and_six;
