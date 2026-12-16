@@ -906,6 +906,7 @@ pub mod three_thousand_seven_hundred_thirty_two;
 pub mod three_thousand_seven_hundred_thirty_four;
 pub mod three_thousand_seven_hundred_thirty_six;
 pub mod three_thousand_seven_hundred_thirty_seven;
+pub mod three_thousand_seven_hundred_thirty_eight;
 pub mod three_thousand_seven_hundred_thirty_nine;
 pub mod three_thousand_seven_hundred_forty;
 pub mod three_thousand_seven_hundred_forty_one;
