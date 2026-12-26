@@ -927,6 +927,7 @@ pub mod three_thousand_seven_hundred_eighty_three;
 pub mod three_thousand_seven_hundred_eighty_nine;
 pub mod three_thousand_eight_hundred_thirty_eight;
 pub mod three_thousand_eight_hundred_forty_one;
+pub mod three_thousand_eight_hundred_forty_two;
 pub mod three_thousand_eight_hundred_sixty_three;
 pub mod three_thousand_eight_hundred_sixty_seven;
 pub mod three_thousand_eight_hundred_seventy;
