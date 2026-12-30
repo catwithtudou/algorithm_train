@@ -292,6 +292,7 @@ pub mod one_thousand_and_ninty_four;
 pub mod one_thousand_one_hundred_and_three;
 pub mod one_thousand_one_hundred_twenty_three;
 pub mod one_thousand_one_hundred_twenty_eight;
+pub mod two_thousand_fifty_three;
 pub mod two_thousand_fifty_four;
 pub mod two_thousand_sixty;
 pub mod two_thousand_sixty_nine;
